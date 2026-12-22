@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103/oyenn86/gift-tag-final-audit/reward.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103)
 
 One short fictional gift tag that changes the story of an ordinary pair of
-socks: Dad was only "mostly good" this year, so Santa's gift reflects the
+socks: Dad was only "mostly good" this year, and Santa's gift reflects the
 final audit. `main.py` (standard library only, no network) writes the
 88-character tag to `/output/entry.txt`.
 
